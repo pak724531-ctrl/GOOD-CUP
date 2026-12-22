@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GOOD CUP — Coffee & Delivery</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+     <!-- ШАПКА САЙТА -->
+
+    <header class="header" id="home">
+
+        <a href="#home" class="logo">
+            <span class="logo-icon">●</span>
+
+            <span class="logo-text">
+                <strong>GOOD CUP</strong>
+                <small>COFFEE & DELIVERY</small>
+            </span>
+        </a>
+
+        <nav class="navigation">
+            <a href="#menu">Меню</a>
+            <a href="#about">О нас</a>
+            <a href="#delivery">Доставка</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+
+        <a href="#menu" class="cart" aria-label="Корзина">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-count">0</span>
+        </a>
+
+    </header>
+
+    <main>
+
+        <!-- ПЕРВЫЙ ЭКРАН -->
+
+        <section class="hero" id="about">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    ВКУСНЫЙ КОФЕ · БЫСТРАЯ ДОСТАВКА
+                </p>
+
+                <h1>
+                    Свежий кофе
+                    в офис за 15 минут
+                </h1>
+
+                <p class="hero-description">
+                    Любимый кофе, который заряжает
+                    на продуктивный день.
+                </p>
+
+                <a href="#contacts" class="button button-primary">
+                    Заказать <span>→</span>
+                </a>
+
+                <!-- ПРЕИМУЩЕСТВА -->
+
+                <div class="features">
+
+                    <div class="feature">
+
+                        <span class="feature-icon">♨</span>
+
+                        <p>
+                            Свежая
+                            обжарка
+                        </p>
+
+                    </div>
+
+                    <div class="feature">
+
+                        <span class="feature-icon">◷</span>
+
+                        <p>
+                            Доставка
+                            от 15 минут
+                        </p>
+
+                    </div>
+
+                    <div class="feature">
+
+                        <span class="feature-icon">🫘</span>
+
+                        <p>
+                            Натуральные
+                            ингредиенты
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ФОТОГРАФИЯ ПЕРВОГО ЭКРАНА -->
+
+            <div class="hero-image">
+
+                <img
+                    src="images/main.jpg"
+                    alt="Чашка свежеприготовленного кофе с молочной пеной"
+                >
+
+            </div>
+
+        </section>
+
+       <!-- КАТАЛОГ НАПИТКОВ -->
+
+<section class="menu-section section" id="menu">
+
+    <div class="section-heading">
+
+        <div>
+            <p class="eyebrow">МЕНЮ</p>
+            <h2>Наши напитки</h2>
+        </div>
+
+
+    </div>
+
+<!-- НАВИГАЦИЯ ПО КАТЕГОРИЯМ -->
+
+<div class="category-navigation">
+    <a href="#classic">Классика</a>
+    <a href="#milk-coffee">Молочный кофе</a>
+    <a href="#author-coffee">Авторский кофе</a>
+</div>
+
+    <!-- КАТЕГОРИЯ: КЛАССИКА -->
+<div class="coffee-category" id="classic">
+    <h2>Классика</h2>
+
+    <div class="cards">
+
+        <!-- ЭСПРЕССО -->
+        <article class="card">
+            <img src="images/espresso.png" alt="Эспрессо в небольшой чашке">
+            <div class="card-content">
+                <h3>Эспрессо</h3>
+                <p>Молотый кофе, горячая вода</p>
+                <strong class="price">180 ₽</strong>
+                <div class="cart-control">
+                    <button class="cart-button add-to-cart" type="button">🛒 В корзину</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- РИСТРЕТТО -->
+        <article class="card">
+            <img src="images/ristretto.png" alt="Ристретто в стеклянной чашке">
+            <div class="card-content">
+                <h3>Ристретто</h3>
+                <p>Молотый кофе, небольшое количество горячей воды</p>
+                <strong class="price">190 ₽</strong>
+                <div class="cart-control">
+                    <button class="cart-button add-to-cart" type="button">🛒 В корзину</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- АМЕРИКАНО -->
+        <article class="card">
+            <img src="images/americano.png" alt="Американо в керамической чашке">
+            <div class="card-content">
+                <h3>Американо</h3>
+                <p>Эспрессо, горячая вода</p>
+                <strong class="price">220 ₽</strong>
+                <div class="cart-control">
+                    <button class="cart-button add-to-cart" type="button">🛒 В корзину</button>
+                </div>
+            </div>
+        </article>
+
+    </div>
+</div>
+
+<!-- КАТЕГОРИЯ: МОЛОЧНЫЙ КОФЕ -->
+<div class="coffee-category" id="milk-coffee">
+    <h2>Молочный кофе</h2>
+
+    <div class="cards">
+
+        <!-- КАПУЧИНО -->
+        <article class="card">
+            <img src="images/cappuccino.png" alt="Капучино в керамической чашке">
+            <div class="card-content">
+                <h3>Капучино</h3>
+                <p>Эспрессо, молоко, воздушная молочная пенка</p>
+                <strong class="price">250 ₽</strong>
+                <div class="cart-control">
+                    <button class="cart-button add-to-cart" type="button">🛒 В корзину</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- ЛАТТЕ -->
+        <article class="card">
+            <img src="images/latte.png" alt="Латте в прозрачном стакане">
+            <div class="card-content">
+                <h3>Латте</h3>
+                <p>Эспрессо, горячее молоко, нежная пенка</p>
+                <strong class="price">280 ₽</strong>
+                <div class="cart-control">
+                    <button class="cart-button add-to-cart" type="button">🛒 В корзину</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- ФЛЭТ УАЙТ -->
+        <article class="card">
+            <img src="images/flat-white.png" alt="Флэт уайт с молочной пеной">
+            <div class="card-content">
+                <h3>Флэт уайт</h3>
+                <p>Двойной эспрессо, молоко, тонкий слой молочной пены</p>
+                <strong class="price">290 ₽</strong>
+                <div class="cart-control">
+                    <button class="cart-button add-to-cart" type="button">🛒 В корзину</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- МАКИАТО -->
+        <article class="card">
+            <img src="images/macchiato.png" alt="Макиато с молочной пеной">
+            <div class="card-content">
+                <h3>Макиато</h3>
+                <p>Эспрессо, небольшое количество молочной пены</p>
+                <strong class="price">230 ₽</strong>
+                <div class="cart-control">
+                    <button class="cart-button add-to-cart" type="button">🛒 В корзину</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- КОРТАДО -->
+        <article class="card">
+            <img src="images/cortado.png" alt="Кортадо в стеклянном стакане">
+            <div class="card-content">
+                <h3>Кортадо</h3>
+                <p>Эспрессо, горячее молоко в равных пропорциях</p>
+                <strong class="price">270 ₽</strong>
+                <div class="cart-control">
+                    <button class="cart-button add-to-cart" type="button">🛒 В корзину</button>
+                </div>
+            </div>
+        </article>
+
+    </div>
+</div>
+
+<!-- КАТЕГОРИЯ: АВТОРСКИЙ КОФЕ -->
+<div class="coffee-category" id="author-coffee">
+    <h2>Авторский кофе</h2>
+
+    <div class="cards">
+
+        <!-- РАФ -->
+        <article class="card">
+            <img src="images/raf.png" alt="Раф-кофе с нежной молочной пеной">
+            <div class="card-content">
+                <h3>Раф</h3>
+                <p>Эспрессо, сливки, ванильный сироп</p>
+                <strong class="price">300 ₽</strong>
+                <div class="cart-control">
+                    <button class="cart-button add-to-cart" type="button">🛒 В корзину</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- МОККО -->
+        <article class="card">
+            <img src="images/mocha.png" alt="Мокко со взбитыми сливками">
+            <div class="card-content">
+                <h3>Мокко</h3>
+                <p>Эспрессо, молоко, шоколадный сироп, взбитые сливки</p>
+                <strong class="price">320 ₽</strong>
+                <div class="cart-control">
+                    <button class="cart-button add-to-cart" type="button">🛒 В корзину</button>
+                </div>
+            </div>
+        </article>
+
+    </div>
+</div> class
+            </div>
+
+</section>
+<!-- БЛОК ОФОРМЛЕНИЯ ЗАКАЗА -->
+
+        <section class="order-section" id="delivery">
+
+            <div class="order-steps">
+
+                <p class="eyebrow">КАК ЗАКАЗАТЬ</p>
+
+                <h2>Всего 3 простых шага</h2>
+
+                <div class="steps">
+
+                    <!-- ПЕРВЫЙ ШАГ -->
+
+                    <div class="step">
+
+                        <div class="step-icon">☕</div>
+
+                        <strong>1</strong>
+
+                        <p>
+                            Выберите
+
+                         кофе
+                        </p>
+
+                    </div>
+
+                    <span class="step-arrow">→</span>
+
+                    <!-- ВТОРОЙ ШАГ -->
+
+                    <div class="step">
+
+                        <div class="step-icon">✆</div>
+
+                        <strong>2</strong>
+
+                        <p>
+                            Оставьте
+
+                         телефон
+                        </p>
+
+                    </div>
+
+                    <span class="step-arrow">→</span>
+                     <!-- ТРЕТИЙ ШАГ -->
+
+                    <div class="step">
+
+                        <div class="step-icon">🚴</div>
+
+                        <strong>3</strong>
+
+                        <p>
+                            Курьер
+
+                         привезёт
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <p class="handwriting">
+                    Быстро. Вкусно. Для вас. ♡
+                </p>
+
+            </div>
+</section>
+            <!-- ГАЛЕРЕЯ КОФЕ -->
+
+<section id="gallery" class="section section-light">
+
+    <h2>Наш кофе</h2>
+
+    <div class="gallery">
+
+        <figure class="gallery-item gallery-item-featured">
+            <img src="images/espresso.png" alt="Эспрессо">
+            <figcaption>Эспрессо</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+            <img src="images/cappuccino.png" alt="Капучино">
+            <figcaption>Капучино</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+            <img src="images/latte.png" alt="Латте">
+            <figcaption>Латте</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+            <img src="images/americano.png" alt="Американо">
+            <figcaption>Американо</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+            <img src="images/raf.png" alt="Раф">
+            <figcaption>Раф</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+            <img src="images/mocha.png" alt="Мокко">
+            <figcaption>Мокко</figcaption>
+        </figure>
+
+    </div>
+
+</section>
+<!-- БЛОК СРАВНЕНИЯ ДО И ПОСЛЕ -->
+<section class="section compare-section" id="compare">
+
+    <div class="page-container">
+
+        <p class="eyebrow">Маленькое удовольствие</p>
+
+        <h2 class="section-title">Кофе меняет настроение</h2>
+
+        <p class="section-intro">
+            Иногда достаточно одной чашки кофе, чтобы день стал чуточку лучше.
+            Передвигайте ползунок и посмотрите, как меняется настроение!
+        </p>
+
+        <div class="comparison" style="--position: 50%;">
+
+            <img
+                class="comparison-image"
+                src="images/after.jpg"
+                alt="Девушка с чашкой кофе в хорошем настроении"
+            >
+
+            <img
+                class="comparison-image comparison-before"
+                src="images/before.jpg"
+                alt="Уставшая девушка за рабочим столом"
+            >
+
+            <span class="comparison-label comparison-label-before">
+                До
+            </span>
+
+            <span class="comparison-label comparison-label-after">
+                После
+            </span>
+
+            <input
+                class="comparison-range"
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                aria-label="Сравнить настроение девушки до и после кофе"
+            >
+
+            <span class="comparison-divider" aria-hidden="true"></span>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ИНТЕРАКТИВНОЕ ИЗОБРАЖЕНИЕ РАФА -->
+<section class="section project-explained" id="details">
+
+    <div class="page-container">
+
+        <p class="eyebrow">Состав и особенности</p>
+
+        <h2 class="section-title">Из чего состоит раф?</h2>
+
+        <p class="section-intro">
+            Нажмите на метки, чтобы узнать больше о нашем напитке.
+        </p>
+
+        <div class="hotspot-map">
+
+            <img
+                src="images/raf.png"
+                alt="Раф с воздушными взбитыми сливками и карамельным топпингом"
+            >
+
+            <details class="hotspot" style="--x: 50%; --y: 23%;">
+                <summary aria-label="Открыть пояснение о взбитых сливках">1</summary>
+                <div class="hotspot-card">
+                    <h3>Взбитые сливки</h3>
+                    <p>Воздушная сливочная шапка делает напиток нежным и придаёт ему красивый внешний вид.</p>
+                </div>
+            </details>
+
+            <details class="hotspot" style="--x: 32%; --y: 39%;">
+                <summary aria-label="Открыть пояснение о карамельном топпинге">2</summary>
+                <div class="hotspot-card">
+                    <h3>Карамельный топпинг</h3>
+                    <p>Сладкая карамель дополняет сливочный вкус и украшает поверхность напитка.</p>
+                </div>
+            </details>
+
+            <details class="hotspot hotspot-left" style="--x: 50%; --y: 68%;">
+                <summary aria-label="Открыть пояснение о кофейной основе">3</summary>
+                <div class="hotspot-card">
+                    <h3>Кофейная основа</h3>
+                    <p>Эспрессо придаёт рафу насыщенный кофейный вкус, который сочетается со сливками.</p>
+                </div>
+            </details>
+
+        </div>
+
+    </div>
+
+</section>
+            <!-- ФОРМА ЗАКАЗА -->
+
+            <div class="order-form-wrapper" id="contacts">
+
+                <form class="order-form">
+
+                    <h3>Оформите заказ</h3>
+
+                    <label class="input-field">
+
+                        <span></span>
+
+                        <input
+                            type="text"
+                            name="name"
+                            placeholder="Ваше имя"
+                            required
+                        >
+
+                    </label>
+
+                    <label class="input-field">
+
+                        <span></span>
+
+                        <input
+                            type="tel"
+                            name="phone"
+                            placeholder="Телефон"
+                            required
+                        >
+
+                    </label>
+
+                    <button type="submit" class="button button-primary form-button">
+                        Жду кофе →
+                    </button>
+
+                    <p class="privacy">
+                        ♙ Ваши данные в безопасности
+                    </p>
+                    </form>
+
+            </div>
+
+            <!-- ПОДВАЛ САЙТА -->
+
+            <footer class="footer">
+
+                <div class="footer-content">
+
+                    <div class="footer-brand">
+                        <h2>GOOD CUP</h2>
+                        <p>COFFEE & DELIVERY</p>
+                        <span>Свежий кофе в офис за 15 минут</span>
+                    </div>
+
+                    <div class="footer-contacts">
+                        <h3>Контакты</h3>
+                        <p>Телефон: +7 (000) 000-00-00</p>
+                        <p>Почта: hello@goodcup.ru</p>
+                        <p>Адрес: г. Сургут</p>
+                    </div>
+
+                    <div class="footer-social">
+                        <h3>Мы в социальных сетях</h3>
+                        <p>ВКонтакте</p>
+                        <p>Telegram</pэспрессо>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+                    <p>© GOOD CUP, 2026. Все права защищены.</p>
+                </div>
+
+            </footer>
+            <script>
+document.addEventListener('DOMContentLoaded', () => {
+    const cartCount = document.querySelector('.cart-count');
+    const cartLink = document.querySelector('.cart');
+    const cards = document.querySelectorAll('.cards > .card');
+
+    let totalCount = 0;
+
+    // Создаём окно корзины
+    const cartModal = document.createElement('div');
+    cartModal.className = 'cart-modal';
+
+    cartModal.innerHTML = `
+        <div class="cart-window">
+            <button class="cart-close" type="button">×</button>
+            <h2>Ваша корзина</h2>
+            <div class="cart-items"></div>
+            <div class="cart-total"></div>
+            <button class="checkout-button" type="button">
+                Перейти к оформлению
+            </button>
+        </div>
+    `;
+
+    document.body.appendChild(cartModal);
+
+    const cartItems = cartModal.querySelector('.cart-items');
+    const cartTotal = cartModal.querySelector('.cart-total');
+
+    function updateCart() {
+        totalCount = 0;
+
+        cards.forEach(card => {
+            totalCount += Number(card.dataset.quantity || 0);
+        });
+
+        cartCount.textContent = totalCount;
+
+        renderCart();
+    }
+
+    function renderCart() {
+        cartItems.innerHTML = '';
+
+        let totalPrice = 0;
+
+        cards.forEach(card => {
+            const quantity = Number(card.dataset.quantity || 0);
+
+            if (quantity === 0) return;
+
+            const name = card.querySelector('h3').textContent;
+            const price = Number(
+                card.querySelector('.price').textContent.replace(/[^\d]/g, '')
+            );
+            const image = card.querySelector('img').src;
+
+            const itemTotal = price * quantity;
+            totalPrice += itemTotal;
+
+            const item = document.createElement('div');
+            item.className = 'cart-item';
+
+            item.innerHTML = `
+                <img src="${image}" alt="${name}">
+                <div class="cart-item-info">
+                    <h3>${name}</h3>
+                    <p>${price} ₽ за шт.</p>
+                    <div class="quantity-control">
+                        <button class="quantity-minus" type="button">−</button>
+                        <span>${quantity}</span>
+                        <button class="quantity-plus" type="button">+</button>
+                    </div>
+                </div>
+                <strong>${itemTotal} ₽</strong>
+            `;
+
+            item.querySelector('.quantity-minus').addEventListener('click', () => {
+                changeQuantity(card, quantity - 1);
+            });
+
+            item.querySelector('.quantity-plus').addEventListener('click', () => {
+                changeQuantity(card, quantity + 1);
+            });
+
+            cartItems.appendChild(item);
+        });
+
+        if (totalCount === 0) {
+            cartItems.innerHTML = '<p class="empty-cart">Ваша корзина пока пуста</p>';
+        }
+
+        cartTotal.textContent = 'Итого: ' + totalPrice + ' ₽';
+    }
+
+    function changeQuantity(card, newQuantity) {
+        const quantity = Math.max(0, newQuantity);
+
+        card.dataset.quantity = quantity;
+
+        const control = card.querySelector('.cart-control');
+
+        if (quantity === 0) {
+            control.innerHTML = `
+                <button class="cart-button add-to-cart" type="button">
+                    🛒 В корзину
+                </button>
+            `;
+        } else {
+            control.innerHTML = `
+                <div class="quantity-control">
+                    <button class="quantity-minus" type="button">−</button>
+                    <span>${quantity}</span>
+                    <button class="quantity-plus" type="button">+</button>
+                </div>
+            `;
+        }
+
+        updateCart();
+    }
+
+    // Кнопки в карточках товаров
+    cards.forEach(card => {
+        const control = card.querySelector('.cart-control');
+
+        control.addEventListener('click', event => {
+            const quantity = Number(card.dataset.quantity || 0);
+
+            if (event.target.closest('.add-to-cart')) {
+                changeQuantity(card, quantity + 1);
+                 }
+                  if (event.target.closest('.quantity-plus')) {
+                changeQuantity(card, quantity + 1);
+            }
+
+            if (event.target.closest('.quantity-minus')) {
+                changeQuantity(card, quantity - 1);
+            }
+        });
+
+        card.dataset.quantity = 0;
+    });
+
+    // Открытие корзины
+    cartLink.addEventListener('click', event => {
+        event.preventDefault();
+        cartModal.classList.add('active');
+        renderCart();
+    });
+
+    // Закрытие корзины
+    cartModal.querySelector('.cart-close').addEventListener('click', () => {
+        cartModal.classList.remove('active');
+    });
+
+    cartModal.addEventListener('click', event => {
+        if (event.target === cartModal) {
+            cartModal.classList.remove('active');
+        }
+    });
+
+    // Переход к оформлению заказа
+    cartModal.querySelector('.checkout-button').addEventListener('click', () => {
+        cartModal.classList.remove('active');
+        document.querySelector('#contacts').scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+
+    updateCart();
+});
+</script> changeQuant
+            </body>
+</html>
